@@ -1,6 +1,17 @@
-# Handover: Two extraordinary executions (2026-11-07)
+# Handover: Two executions without precedent (2026-12-03)
 
 ## What changed and why
+- **Database update (Dec 1, 2026), hero viewport scaling & SEO (Mir, 2026-12-03):** appended four Bangladeshi
+  nationals executed on 1 December 2026 (`Imran Muhammad`, `Md Imran Khan`, `Md Shahanur Mia`, `Mujahidul Islam`;
+  `Armed robbery, kidnapping with ransom, violent assault and terrorism · Hudud`) to `.nl` (887 → 891 entries;
+  Foreign nationals 439 → 443; Bangladesh 5 → 9) with an explicit `Update (December 1, 2026)` note explaining that the
+  main data cutoff remains 20 October 2026 and only these four individuals fall outside it; story copy, dot scenes
+  and charts unchanged. Adjusted `.hero__body` bottom padding (`max(15vh, calc(12vh + 18px))` + `svh` twin), `h1`/`.dek`
+  fluid caps, and short/narrow viewport media rule so the longer headline ("Two executions without precedent") and dek
+  fit cleanly above the fold on all 37 tested viewports (`320x460` and `480x320` to `2560x1300`, 0 failures, 0
+  overflow). Updated SEO (`<title>`, meta description, keywords, `news_keywords`, `article:tag`, OG, Twitter, JSON-LD
+  headline/alternativeHeadline/wordCount 3241, `sitemap.xml`, `llms.txt`, `robots.txt`, `README.md`, `CLAUDE.md`) and
+  set publish/modified dates to `2026-12-03T00:00:00+06:00`. `lint.py` passes (0 errors).
 - **Sweety's parents photo (Mir, 2026-11-07):** after "...did not know there had been a trial." in "Confusion over
   charges", `figure.ph` with Mir's caption verbatim ("Sweety’s parents broke down in tears as they held her photograph.
   Photo: The Daily Star.", credit in `.credit`). Edge to edge on phones, 900px from 760px like the charts. Built by
