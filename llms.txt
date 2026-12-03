@@ -1,4 +1,4 @@
-# Two executions without precedent
+# Two executions, many unanswered questions
 
 > A Daily Star analysis of 665 Saudi execution statements from Jan 2024 to Oct 20, 2026 finds no precedent since at least 2005 for Nazrul and Sweety’s executions.
 
@@ -8,7 +8,7 @@ Planning & design: Abdullah Hel Bubun. Development: Mir Rownak, Abdullah Hel Bub
 
 ## Story
 
-- [Two executions without precedent](https://campaign.thedailystar.net/saudi-execution/): the full article with its charts, and the database of the 887 people named in Saudi Interior Ministry press statements (January 2024 – 20 October 2026), plus four Bangladeshi nationals executed on 1 December 2026 (891 entries total).
+- [Two executions, many unanswered questions](https://campaign.thedailystar.net/saudi-execution/): the full article with its charts, and the database of the 887 people named in Saudi Interior Ministry press statements (January 2024 – 20 October 2026), plus four Bangladeshi nationals executed on 1 December 2026 (891 entries total).
 
 ## Sections
 

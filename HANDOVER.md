@@ -1,4 +1,4 @@
-# Handover: Two executions without precedent (2026-12-03)
+# Handover: Two executions, many unanswered questions (2026-12-03)
 
 ## What changed and why
 - **Database update (Dec 1, 2026), hero viewport scaling & SEO (Mir, 2026-12-03):** appended four Bangladeshi
@@ -7,7 +7,7 @@
   Foreign nationals 439 → 443; Bangladesh 5 → 9) with an explicit `Update (December 1, 2026)` note explaining that the
   main data cutoff remains 20 October 2026 and only these four individuals fall outside it; story copy, dot scenes
   and charts unchanged. Adjusted `.hero__body` bottom padding (`max(15vh, calc(12vh + 18px))` + `svh` twin), `h1`/`.dek`
-  fluid caps, and short/narrow viewport media rule so the longer headline ("Two executions without precedent") and dek
+  fluid caps, and short/narrow viewport media rule so the longer headline ("Two executions, many unanswered questions") and dek
   fit cleanly above the fold on all 37 tested viewports (`320x460` and `480x320` to `2560x1300`, 0 failures, 0
   overflow). Updated SEO (`<title>`, meta description, keywords, `news_keywords`, `article:tag`, OG, Twitter, JSON-LD
   headline/alternativeHeadline/wordCount 3241, `sitemap.xml`, `llms.txt`, `robots.txt`, `README.md`, `CLAUDE.md`) and

@@ -1,4 +1,4 @@
-# Two executions without precedent · The Daily Star
+# Two executions, many unanswered questions · The Daily Star
 
 Live URL: **https://campaign.thedailystar.net/saudi-execution/** · Published 3 December 2026
 

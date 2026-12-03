@@ -1,4 +1,4 @@
-# Two executions without precedent (The Daily Star)
+# Two executions, many unanswered questions (The Daily Star)
 
 Scroll-driven visual story on Saudi Arabia's execution of Nazrul Islam Abdul Basir and Sweety Akhtar, with
 an analysis of 887 executions (Jan 2024 to 20 Oct 2026) and four Bangladeshi nationals executed on 1 Dec 2026
